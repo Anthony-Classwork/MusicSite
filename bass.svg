@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 420" role="img" aria-label="Violin-shaped bass guitar illustration">
+<rect x="92" y="10" width="16" height="30" rx="3" fill="#14202a"/>
+<rect x="88" y="38" width="24" height="120" fill="#4a3426"/>
+<path d="M100 140 C40 140 30 200 70 225 C30 250 25 330 65 370 C85 390 115 390 135 370 C175 330 170 250 130 225 C170 200 160 140 100 140Z" fill="#a5342b" stroke="#14202a" stroke-width="4"/>
+<path d="M100 150 C60 150 55 195 80 215" fill="none" stroke="#e08a80" stroke-width="3" opacity=".6"/>
+<rect x="82" y="312" width="36" height="8" rx="2" fill="#14202a"/>
+<g stroke="#c9a24a" stroke-width="1.5"><line x1="94" y1="45" x2="94" y2="315"/><line x1="100" y1="45" x2="100" y2="315"/><line x1="106" y1="45" x2="106" y2="315"/></g>
+<rect x="78" y="268" width="44" height="14" rx="4" fill="#14202a"/>
+</svg>

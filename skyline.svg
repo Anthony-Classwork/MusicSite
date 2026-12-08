@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Stylized Liverpool waterfront skyline at dusk">
+<rect width="1200" height="220" fill="#1f2a33"/>
+<circle cx="930" cy="70" r="34" fill="#c9a24a" opacity=".85"/>
+<g fill="#2e3d49">
+<rect x="60" y="120" width="90" height="70"/><rect x="170" y="100" width="70" height="90"/><rect x="260" y="130" width="110" height="60"/>
+<rect x="400" y="90" width="80" height="100"/><rect x="760" y="110" width="100" height="80"/><rect x="880" y="125" width="80" height="65"/>
+<rect x="990" y="95" width="70" height="95"/><rect x="1080" y="130" width="100" height="60"/></g>
+<g fill="#3b4d5c">
+<rect x="520" y="95" width="200" height="95"/>
+<rect x="535" y="55" width="42" height="40"/><rect x="663" y="55" width="42" height="40"/>
+<circle cx="556" cy="78" r="13" fill="#dfe6ea"/><circle cx="684" cy="78" r="13" fill="#dfe6ea"/>
+<path d="M535 55 L556 30 L577 55Z"/><path d="M663 55 L684 30 L705 55Z"/>
+<rect x="595" y="62" width="50" height="33"/><path d="M595 62 L620 34 L645 62Z"/><rect x="617" y="14" width="6" height="22"/></g>
+<g fill="#c9a24a"><rect x="552" y="108" width="6" height="8"/><rect x="580" y="108" width="6" height="8"/><rect x="610" y="108" width="6" height="8"/><rect x="640" y="108" width="6" height="8"/><rect x="670" y="108" width="6" height="8"/><rect x="552" y="140" width="6" height="8"/><rect x="610" y="140" width="6" height="8"/><rect x="670" y="140" width="6" height="8"/></g>
+<rect y="190" width="1200" height="30" fill="#14202a"/>
+<g stroke="#a5342b" stroke-width="3" opacity=".7"><line x1="520" y1="200" x2="720" y2="200"/><line x1="560" y1="210" x2="680" y2="210"/></g>
+</svg>

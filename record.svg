@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Vinyl record with a red label">
+<circle cx="200" cy="200" r="196" fill="#0c1218"/>
+<g fill="none" stroke="#26333d" stroke-width="1.5"><circle cx="200" cy="200" r="180"/><circle cx="200" cy="200" r="165"/><circle cx="200" cy="200" r="150"/><circle cx="200" cy="200" r="135"/><circle cx="200" cy="200" r="120"/><circle cx="200" cy="200" r="105"/></g>
+<path d="M200 200 L330 70 A185 185 0 0 1 380 160 Z" fill="#fff" opacity=".05"/>
+<circle cx="200" cy="200" r="78" fill="#a5342b"/>
+<circle cx="200" cy="200" r="70" fill="none" stroke="#c9a24a" stroke-width="2"/>
+<path id="p" d="M200 200 m-52 0 a52 52 0 1 1 104 0" fill="none"/>
+<text font-family="Georgia,serif" font-size="15" fill="#f4f7f8" text-anchor="middle"><textPath href="#p" startOffset="50%">LIVERPOOL 1960</textPath></text>
+<text x="200" y="232" font-family="Georgia,serif" font-size="13" fill="#c9a24a" text-anchor="middle">33 1/3 RPM</text>
+<circle cx="200" cy="200" r="8" fill="#dfe6ea"/>
+</svg>
